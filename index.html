@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Mohammad Abu Jafar, web developer based in Chattogram, Bangladesh. Practical web apps, business tools and automation.">
+  <title>Mohammad Abu Jafar — Web Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) { /* localStorage unavailable: keep default theme */ }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#top">Mohammad Abu Jafar</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">
+            <span id="themeToggleLabel">Dark mode</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="top">
+      <p class="hero-eyebrow">Chattogram, Bangladesh · Open to remote work</p>
+      <h1>Mohammad Abu Jafar</h1>
+      <p class="hero-role">Web Developer</p>
+      <p class="hero-text">
+        I build practical web apps, business tools and automation with an
+        AI-assisted workflow — tools that solve everyday problems for small
+        businesses and individuals.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn btn-secondary" href="https://github.com/AGISpecialist" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+      </div>
+    </section>
+
+    <section class="section container" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <p>
+        I am a web developer based in Chattogram, Bangladesh, focused on
+        practical web applications, business tools and automation. My work
+        combines front-end development with real-world technical experience:
+        before moving into software, I spent 5 years doing professional CCTV
+        setup work, which gives me a practical understanding of how small
+        businesses actually use technology day to day.
+      </p>
+      <p>
+        I am open to remote web development opportunities.
+      </p>
+    </section>
+
+    <section class="section container" id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <ul class="skills-grid">
+        <li class="skill-card"><h3>HTML</h3><p>Semantic, accessible page structure.</p></li>
+        <li class="skill-card"><h3>CSS</h3><p>Responsive layouts that work on any screen size.</p></li>
+        <li class="skill-card"><h3>JavaScript</h3><p>Interactive web apps and browser-based tools.</p></li>
+        <li class="skill-card"><h3>Python</h3><p>Automation scripts and report generation.</p></li>
+        <li class="skill-card"><h3>Web apps &amp; business tools</h3><p>Calculators, generators and trackers for daily business use.</p></li>
+        <li class="skill-card"><h3>Excel / Google Sheets automation</h3><p>Turning manual spreadsheet work into repeatable processes.</p></li>
+        <li class="skill-card"><h3>Bug fixing</h3><p>Finding and fixing issues in existing pages and scripts.</p></li>
+        <li class="skill-card"><h3>AI-assisted workflow</h3><p>Using AI tools to build, test and document faster.</p></li>
+      </ul>
+    </section>
+
+    <section class="section container" id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Featured projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Amar Hisab — Daily Expense &amp; Income Tracker</h3>
+          <p>
+            A Bengali daily expense and income tracking Android app. Fully
+            offline, with cash/bank/FDR/DPS totals, receivables and payables,
+            monthly summaries, and JSON backup/restore.
+          </p>
+          <p class="project-tech">Android · Java (WebView) · HTML · CSS · JavaScript</p>
+          <a class="project-link" href="https://github.com/AGISpecialist/amar-hisab-android" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </article>
+
+        <article class="project-card">
+          <h3>CCTV Storage &amp; Cost Calculator</h3>
+          <p>
+            A web tool that estimates recording storage, recommended HDD and
+            NVR/DVR size, and an itemised installation cost in BDT from camera
+            count, bitrate and retention days. Built from real CCTV setup
+            experience.
+          </p>
+          <p class="project-tech">HTML · CSS · JavaScript</p>
+          <a class="project-link" href="https://github.com/AGISpecialist/cctv-storage-cost-calculator" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Small Business Invoice Generator</h3>
+          <p>
+            Create clean, print-ready invoices in the browser: dynamic line
+            items, discount and VAT, live totals in BDT, and drafts saved
+            locally. No sign-up, no server.
+          </p>
+          <p class="project-tech">HTML · CSS · JavaScript</p>
+          <a class="project-link" href="https://github.com/AGISpecialist/small-business-invoice-generator" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Python Sales Report Automation</h3>
+          <p>
+            A Python command-line tool that reads a sales CSV and produces a
+            Markdown summary report — total revenue, revenue by product and
+            by date, and the best-selling product.
+          </p>
+          <p class="project-tech">Python 3 · CSV · Markdown</p>
+          <a class="project-link" href="https://github.com/AGISpecialist/python-sales-report-automation" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="background" aria-labelledby="background-heading">
+      <h2 id="background-heading">Technical background</h2>
+      <ul class="background-list">
+        <li><strong>CCTV installation:</strong> 5 years of professional CCTV setup experience, including camera, XVR/DVR and IP camera/NVR setup.</li>
+        <li><strong>Education:</strong> HSC in Business Studies (2011), Fatikchhari Government College.</li>
+      </ul>
+    </section>
+
+    <section class="section container" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>
+        The best way to reach me is through my GitHub profile:
+        <a href="https://github.com/AGISpecialist" target="_blank" rel="noopener noreferrer">github.com/AGISpecialist</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Mohammad Abu Jafar · Chattogram, Bangladesh</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
